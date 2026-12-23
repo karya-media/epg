@@ -1,5 +1,5 @@
 EPG MERGE REPORT
-Generated: 2026-12-23 13:44:11 UTC
+Generated: 2026-12-23 22:53:55 UTC
 
 [FAIL] URL   https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz :: ValueError: source exceeds 80 MB
 [FAIL] URL   https://beetv.my.id/epg.php :: HTTPError: HTTP Error 404: Not Found
@@ -7,8 +7,8 @@ Generated: 2026-12-23 13:44:11 UTC
 
 Sources successful : 1
 Sources failed    : 2
-Input channels    : 92
-Output channels   : 92
-Input programmes  : 16803
-Output programmes : 16803
+Input channels    : 91
+Output channels   : 91
+Input programmes  : 16703
+Output programmes : 16703
 Output file       : docs/epg.xml
